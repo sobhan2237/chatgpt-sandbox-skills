@@ -1,0 +1,114 @@
+[
+  {
+    "name": "user_settings__get_user_settings",
+    "summary": "Read current ChatGPT appearance, accent color, and personality settings."
+  },
+  {
+    "name": "user_settings__set_setting",
+    "summary": "Change an allowed appearance, accent color, or personality setting."
+  },
+  {
+    "name": "mcp__Automations__create",
+    "summary": "Create a scheduled or conditional task automation."
+  },
+  {
+    "name": "mcp__Automations__get",
+    "summary": "Read an automation's saved instructions and schedule limits."
+  },
+  {
+    "name": "mcp__Automations__list_event_sources",
+    "summary": "List connected apps with supported automation events."
+  },
+  {
+    "name": "mcp__Automations__notify_parent",
+    "summary": "Send a model-visible notification to the current parent target."
+  },
+  {
+    "name": "mcp__Automations__peek",
+    "summary": "Privately look up task automations."
+  },
+  {
+    "name": "mcp__Automations__run_now",
+    "summary": "Run an existing enabled automation once immediately."
+  },
+  {
+    "name": "mcp__Automations__update",
+    "summary": "Update an existing automation."
+  },
+  {
+    "name": "mcp__Plugin_Management__get_app_permissions",
+    "summary": "Inspect a plugin's permissions and granted scopes."
+  },
+  {
+    "name": "mcp__Plugin_Management__get_plugin_dependencies",
+    "summary": "Resolve a plugin's declared dependencies and installation state."
+  },
+  {
+    "name": "mcp__Plugin_Management__search_plugins",
+    "summary": "Search available plugins."
+  },
+  {
+    "name": "mcp__Plugin_Management__suggest_plugins",
+    "summary": "Suggest eligible plugins for the user to connect."
+  },
+  {
+    "name": "mcp__Plugin_Management__uninstall_app",
+    "summary": "Uninstall a plugin when explicitly requested."
+  },
+  {
+    "name": "mcp__Plugin_Management__update_app_permissions",
+    "summary": "Update global or plugin-specific permissions."
+  },
+  {
+    "name": "files__create_reference_image",
+    "summary": "Save an explicitly requested reference image."
+  },
+  {
+    "name": "files__update_reference_image",
+    "summary": "Update a saved reference image."
+  },
+  {
+    "name": "files__delete_reference_image",
+    "summary": "Delete a saved reference image."
+  },
+  {
+    "name": "files__list_reference_images",
+    "summary": "List saved reference images."
+  },
+  {
+    "name": "files__list",
+    "summary": "Browse conversation files or Library metadata."
+  },
+  {
+    "name": "files__search",
+    "summary": "Search file content semantically."
+  },
+  {
+    "name": "files__read",
+    "summary": "Read a known file or range, including document pages."
+  },
+  {
+    "name": "files__find",
+    "summary": "Find exact text in a known file."
+  },
+  {
+    "name": "files__materialize",
+    "summary": "Copy an accessible file into the working container."
+  },
+  {
+    "name": "files__manage_library",
+    "summary": "Upload, move, rename, delete, or create Library folders."
+  },
+  {
+    "name": "files__share",
+    "summary": "Share or revoke access to an owned Library item."
+  },
+  {
+    "name": "skills__read",
+    "summary": "Read an available skill's instructions and bundled references."
+  },
+  {
+    "name": "skills__list",
+    "summary": "List installed skills available in this conversation."
+  }
+]

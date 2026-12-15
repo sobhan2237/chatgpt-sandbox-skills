@@ -1,0 +1,34 @@
+load("@rules_oai//pytypes:defs.bzl", "pytypes_config")
+load("//project/bazel/rules:python.bzl", "oai_py_library")
+
+oai_py_library(
+    name = "ace_tools",
+    data = [":pytypes_config"],
+    imports = [
+        ".",
+    ],
+    src_excludes = [
+        "**/*_test.py",
+        "**/__main__.py",
+        "**/conftest.py",
+        "**/test_*.py",
+        "manage/applied_spec.py",
+        "manage/helm/**",
+        "manage/kube/**",
+        "setup.py",
+    ],
+    src_includes = ["**/*.py"],
+    visibility = [
+        "//visibility:public",
+    ],
+    deps = [
+        "//project/ace/applied/applied-ace-client:applied_ace_client",
+        "@pypi//pandas",
+        "@pypi//requests",
+    ],
+)
+
+pytypes_config(
+    name = "pytypes_config",
+    config = "pyproject.toml",
+)

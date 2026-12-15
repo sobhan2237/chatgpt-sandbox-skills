@@ -1,0 +1,8 @@
+Archive manifest
+- skills/docx/
+- skills/pdfs/
+- skills/slides/
+- skills/spreadsheets/
+- skills/plugin-management/SKILL.md
+- toolkits/ace-tools/
+- toolkits/apply_patch/bin/

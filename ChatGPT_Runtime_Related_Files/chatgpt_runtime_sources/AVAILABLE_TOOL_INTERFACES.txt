@@ -1,0 +1,32 @@
+Callable tool interfaces exposed to this session (names only; this is an interface inventory, not the implementation source code):
+user_settings__get_user_settings
+user_settings__set_setting
+mcp__Automations__create
+mcp__Automations__get
+mcp__Automations__list_event_sources
+mcp__Automations__notify_parent
+mcp__Automations__peek
+mcp__Automations__run_now
+mcp__Automations__update
+mcp__Plugin_Management__get_app_permissions
+mcp__Plugin_Management__get_plugin_dependencies
+mcp__Plugin_Management__search_plugins
+mcp__Plugin_Management__suggest_plugins
+mcp__Plugin_Management__uninstall_app
+mcp__Plugin_Management__update_app_permissions
+files__create_reference_image
+files__update_reference_image
+files__delete_reference_image
+files__list_reference_images
+files__list
+files__search
+files__read
+files__find
+files__materialize
+files__manage_library
+files__share
+skills__read
+skills__list
+
+Count: 28 callable interfaces.
+The interface inventory does not include server-side implementations, credentials, private API endpoints, model weights, training datasets, or hidden platform configuration.
